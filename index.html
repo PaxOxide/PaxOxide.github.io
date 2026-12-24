@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pax Oxide · PvE Stats</title>
+<meta name="description" content="PvE leaderboard and monument statistics of the Pax Oxide Rust server.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff9933">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pax Oxide | PvE | EU">
+<meta property="og:title" content="Pax Oxide · PvE Stats">
+<meta property="og:description" content="Live PvE leaderboard of the current wipe, player search, all-time records and monument statistics.">
+<meta property="og:url" content="https://paxoxide.github.io/">
+<meta property="og:image" content="https://paxoxide.github.io/assets/pax-oxide-banner.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="256">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/pax-oxide-logo.png">
+<link rel="apple-touch-icon" href="assets/pax-oxide-logo.png">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header>
+  <a class="brand" href="#/"><img src="assets/pax-oxide-logo.png" alt="" width="34" height="34">PAX OXIDE <span>PvE STATS</span></a>
+  <nav class="pages" id="pages">
+    <a href="#/" data-page="">Dashboard</a>
+    <a href="#/combat" data-page="combat">Combat</a>
+    <a href="#/loot" data-page="loot">Loot</a>
+    <a href="#/gathering" data-page="gathering">Gathering</a>
+    <a href="#/hunting" data-page="hunting">Hunting</a>
+    <a href="#/farming" data-page="farming">Farming</a>
+    <a href="#/travel" data-page="travel">Travel</a>
+    <a href="#/deaths" data-page="deaths">Deaths</a>
+    <a href="#/monuments" data-page="monuments">Monuments</a>
+    <a href="#/players" data-page="players">Players</a>
+  </nav>
+  <div class="scope" role="group" aria-label="Time range">
+    <button data-scope="wipe" class="on">This wipe</button>
+    <button data-scope="lastwipe">Last wipe</button>
+    <button data-scope="alltime">All time</button>
+  </div>
+  <select id="lang" class="lang" aria-label="Language"></select>
+</header>
+<main id="main"><p class="muted">Loading…</p></main>
+<div id="tip" class="tip" hidden></div>
+<footer>Updated every 15 minutes · In game: /stats and /top · Pax Oxide | PvE | EU</footer>
+<script src="icons.js?v=3"></script>
+<script src="app.js?v=4"></script>
+</body>
+</html>
